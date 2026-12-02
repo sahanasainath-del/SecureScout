@@ -1,0 +1,25 @@
+[project]
+name = "securescout"
+version = "0.1.0"
+description = "A security-first AI agent for internship and job search"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Sahana Sainath" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+securescout = "securescout.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["securescout"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
