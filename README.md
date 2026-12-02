@@ -106,4 +106,5 @@ Full plan: [`docs/v3-build-spec.md`](docs/v3-build-spec.md)
 [SentinelAI](https://github.com/sahanasainath-del/SentinelAI): my prompt-security scanner for LLM inputs.
 
 ## Contact
-Open to cybersecurity / AI security internships. LinkedIn: `[add link]`
+Open to cybersecurity / AI security internships. LinkedIn: https://www.linkedin.com/in/sahana-sainath-a84989301?utm_source=share_via&utm_content=profile&utm_medium=member_android
+
