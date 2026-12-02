@@ -1,0 +1,11 @@
+{
+  "name": "Sample Student",
+  "graduation_year": 2029,
+  "current_year_of_study": 2,
+  "skills": ["Python", "SQL", "Linux", "Networking", "Threat detection", "Security monitoring", "Cloud security", "Prompt injection detection", "Vulnerability assessment", "SIEM"],
+  "target_roles": ["Security Engineering", "SOC Analyst", "Cloud Security", "AI Security"],
+  "locations": ["Bengaluru", "Chennai", "Coimbatore"],
+  "open_to_remote": true,
+  "paid_only": true,
+  "years_experience": 0
+}
